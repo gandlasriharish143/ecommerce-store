@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+</head>
+<body>
+
+    <h1>Login</h1>
+
+    <input type="text" id="username" placeholder="Enter Username">
+
+    <select id="role">
+        <option>User</option>
+        <option>Admin</option>
+    </select>
+
+    <button onclick="login()">Login</button>
+
+    <script>
+        function login() {
+            let username = document.getElementById("username").value;
+            let role = document.getElementById("role").value;
+
+            localStorage.setItem("username", username);
+            localStorage.setItem("role", role);
+
+            window.location.href = "index.html";
+        }
+    </script>
+
+</body>
+</html>
